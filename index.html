@@ -170,9 +170,9 @@
       .hero {
         position: relative;
         display: flex;
-        align-items: flex-start;
+        align-items: center;
         min-height: 100svh;
-        padding: 6rem clamp(1.25rem, 8vw, 9rem) clamp(4rem, 8vh, 7rem);
+        padding: 5rem clamp(1.25rem, 8vw, 9rem);
       }
       .hero-content { width: 100%; }
       .eyebrow {
@@ -189,6 +189,8 @@
         display: block;
         width: min(64rem, 76vw);
         height: auto;
+        max-height: calc(100svh - 10rem);
+        object-fit: contain;
         margin: 0 auto;
         filter: url(#remove-logo-black) drop-shadow(0 1.5rem 3rem rgba(0, 0, 0, 0.72));
       }
@@ -559,7 +561,7 @@
         letter-spacing: 0.12em;
         text-transform: uppercase;
       }
-      .footer-links { display: flex; justify-self: end; gap: 1.5rem; }
+      .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; justify-self: end; gap: 1.5rem; }
       .footer-links a:hover { color: var(--acid); }
 
       @media (max-width: 900px) {
@@ -590,10 +592,10 @@
         .site-header { padding-top: 1.4rem; }
         .spotify-link { font-size: 0; }
         .spotify-link svg { width: 1.25rem; }
-        .hero { padding-top: 6rem; }
+        .hero { padding-inline: 0.75rem; }
         .hero-logo {
-          width: min(100vw, 38rem);
-          margin-left: calc((100% - min(100vw, 38rem)) / 2);
+          width: min(100%, 38rem);
+          margin-inline: auto;
         }
         .hero-bottom, .section-heading, .new-card, .about-layout { grid-template-columns: 1fr; }
         .hero-bottom { gap: 2rem; }
@@ -675,14 +677,6 @@
         <div class="hero-content">
           <h1 class="sr-only">Kristofer Robyn</h1>
           <img class="hero-logo" src="kristofer-robyn-logo.png" alt="Kristofer Robyn" width="1290" height="697" fetchpriority="high" />
-          <div class="hero-bottom">
-            <div class="hero-meta">
-              <p><strong>DATES</strong>SOON</p>
-              <p><strong>MERCH</strong>SOON</p>
-            </div>
-            <p class="hero-intro"></p>
-            <a class="reel-link" href="https://www.instagram.com/p/C_rFKz1IaSJ/" target="_blank" rel="noopener noreferrer">Video credits ↗</a>
-          </div>
         </div>
       </section>
 
@@ -802,6 +796,7 @@
         <a href="https://soundcloud.com/kristoferobyn" target="_blank" rel="noopener noreferrer">SoundCloud</a>
         <a href="https://www.facebook.com/kristoferobyn/" target="_blank" rel="noopener noreferrer">Facebook</a>
         <a href="mailto:vivaliferecords@gmail.com">Contact</a>
+        <a href="https://www.instagram.com/p/C_rFKz1IaSJ/" target="_blank" rel="noopener noreferrer">Video credits</a>
       </div>
     </footer>
 
